@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Wahlomat Icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="100%" stop-color="#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="url(#g)"/>
+  <circle cx="128" cy="92" r="28" fill="#ffffff" opacity="0.95"/>
+  <rect x="76" y="136" width="104" height="16" rx="8" fill="#ffffff" opacity="0.95"/>
+  <rect x="76" y="164" width="74" height="16" rx="8" fill="#ffffff" opacity="0.95"/>
+</svg>
